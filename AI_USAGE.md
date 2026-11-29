@@ -1,5 +1,17 @@
 report.ai_used=false
 
+## PR02
+
+Изначальная сдача PR02 (пакет `turtle_bringup`, launch, опыт с именем топика) — ИИ не использовался.
+
+Дополнение от 2026-11-29 (пересдача evidence):
+- Использован ИИ: да (`ai_used: true` в отчёте этой ПР).
+- Модель и версия: Qwen3.8-flash-next (ID `deepcode/qwen3.8-flash-next`).
+- Среда или интерфейс агента: Kilo CLI в VS Code.
+- Затронутые компоненты: `evidence/pr02/commands.md`, `evidence/pr02/report.json`, пин комплекта в `.github/workflows/PR02.yml`.
+- Характер помощи: разбор использованных Linux-команд и операторов по актуальному условию ПР02, переоформление пересдачи по правилам двух коммитов.
+- Как результат был проверен независимо: команды и их вывод взяты из уже закоммиченных логов этой работы, `python3 -m py_compile` launch-файла, `python3 .course-kit/v1/tools/check_practice.py PR02 --submission .`, зелёный CI.
+
 ## PR03
 
 - Использован ИИ: да (`ai_used: true` в отчёте этой ПР).
