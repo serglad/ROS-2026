@@ -11,3 +11,4 @@ evidence/pr05/bag/
 
 fixtures/
 .pytest_cache/
+.vscode/
